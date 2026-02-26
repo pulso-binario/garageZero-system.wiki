@@ -1,4 +1,4 @@
-# Local Dev
+## Local Dev
 
 1. Create an `application-local.properties`
 ```
